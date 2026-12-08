@@ -1,0 +1,16 @@
+change "git add README.md" to "git add ."
+
+[Updating Files]
+git add .
+git commit -m "your-personal-comment" 
+git push
+
+Virtual Environment
+
+create:
+py -m venv .venv (windows)
+python3 -m venv .venv (mac)
+
+activate:
+.venv\Scripts\activate (windows)
+source .venv\bin\activate
